@@ -33,5 +33,5 @@
 
 ### 📊 Активность на GitHub
 
-![GitHub Stats](https://vercel.app)
+![GitHub Stats](https://ghstats.dev)
 
