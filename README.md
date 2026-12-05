@@ -4,7 +4,7 @@
 
 🌐 **Сайт-портфолио:** [askivg.ru](https://askivg.ru)  
 📫 **Почта:** [g.aleks80@gmail.com](mailto:g.aleks80@gmail.com)  
-💬 **Telegram:** `@ваш_telegram`
+💬 **Telegram:** `(https://t.me/AleksandrGV80)`
 
 ---
 
