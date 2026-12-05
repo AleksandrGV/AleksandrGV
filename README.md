@@ -1,9 +1,31 @@
-- 👋 Hi, I’m @AleksandrGV
-- 👀 I’m interested in web development
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me g.aleks80@gmail.com
+### Привет! Я Александр — Fullstack веб-разработчик 👋
 
-<!---
-AleksandrGV/AleksandrGV is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Создаю современные сайты, веб-приложения и сервисы под ключ с активным использованием **AI-инструментов**. Такой подход позволяет мне кратно ускорять разработку — от идеи и прототипа до полноценного деплоя на сервер, фокусируясь на архитектуре, безопасности и пользе для бизнеса.
+
+🌐 **Сайт-портфолио:** [askivg.ru](https://askivg.ru)  
+📫 **Почта:** [g.aleks80@gmail.com](mailto:g.aleks80@gmail.com)  
+💬 **Telegram:** `@ваш_telegram`
+
+---
+
+### 🛠 Стек и инструменты
+
+* **Frontend:** HTML5, CSS3 (BEM, Grid, Flexbox, адаптивная вёрстка), JavaScript (ES6+), Three.js
+* **Backend & Базы данных:** Node.js, Express, PHP, MySQL, REST API
+* **AI & Внешние интеграции:** LLM / нейросетевые API (текст и изображения), Wildberries Content API, платёжные шлюзы
+* **AI-Assisted Workflow:** ускоренное проектирование, генерация и рефакторинг кода с помощью ИИ для быстрого запуска MVP и коммерческих проектов
+* **Инфраструктура:** Git, GitHub, Linux VPS, Nginx, SSL, OSPanel
+
+---
+
+### 🚀 Ключевые проекты
+
+* **[A.S.K.I.V.G. Studio](https://askivg.ru)** — сайт-портфолио веб-студии с интерактивными блоками, формой обратной связи и современным адаптивным интерфейсом.
+* **AI Content Generator для маркетплейсов** *(коммерческий проект, код в приватном репозитории)* — веб-сервис для автоматической генерации продающих описаний и инфографики карточек товаров с прямой интеграцией по API Wildberries.
+
+---
+
+### 📊 Активность на GitHub
+
+![GitHub Stats](https://vercel.app)
+
